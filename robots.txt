@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://carebychanchal.github.io/care-by-chanchal/sitemap.xml
+Sitemap: https://carebychanchal.com/sitemap.xml
+
